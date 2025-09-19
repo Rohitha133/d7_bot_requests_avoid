@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    {% if submitted %}
+    <h1>{{name}} Your Feedback received</h1>
+    {% else %}
+    <h1>Feedback form</h1>
+    <form method="post">
+    {{form.as_p}}
+    {% csrf_token %}
+    <input type="submit" value="submit">
+    </form>
+    {% endif %}
+</body>
+</html>
